@@ -27,7 +27,9 @@ Click on your new block to be taken to its event handlers. Since you haven't cre
 
 <img width="100%" alt="screen shot 2017-03-08 at 2 51 29 pm" src="https://cloud.githubusercontent.com/assets/10930201/23723434/c9489cf6-040e-11e7-9f60-e36979224b9f.png">
 
+
 # IBM Watson Event Handler
+
 
 Name this one "IBM Watson" and name the channel "sentiment-analysis". Select "Before publish or fire" as the type.
 
