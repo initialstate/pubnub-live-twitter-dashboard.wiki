@@ -20,4 +20,6 @@ Click on the "Blocks" tab on the left hand side of the page. Here is where our W
 
 Create a block and name it - I just called mine "Sentiment". You should only have one key option because we didn't create any extra.
 
+<img width="100%" alt="screen shot 2017-03-08 at 2 39 47 pm" src="https://cloud.githubusercontent.com/assets/10930201/23723266/1e2fbeda-040e-11e7-8427-826b632af73f.png">
+
 
