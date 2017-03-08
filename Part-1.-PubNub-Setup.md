@@ -10,12 +10,14 @@ First things first, you need to create a PubNub account. You can register here: 
 
 <img width="30%" alt="screen shot 2017-03-08 at 1 57 55 pm" align="left" src="https://cloud.githubusercontent.com/assets/10930201/23722931/d7ad1120-040c-11e7-8e7f-6d769180cc35.png">Once you're in and on the main page, scroll down to create an app. Apps are basically treated like projects, so each one has unique keys and blocks. Enter the name you want for your app (I named mine "Current Emotion in US") and click "Create New App". Click on your new app!
 
-You will be taken to the "Key Info" page for your app. We'll need these keys later!
+You will be taken to the "Key Info" page for your app. We'll need these keys later! Click on the Key box (should be named "Free") to be taken to where you can enable features for said key set. Under the "Application add-ons" section, click on the slider next to "PubNub Blocks" to turn them on.
+
+<img width="100%" alt="screen shot 2017-03-08 at 2 45 50 pm" src="https://cloud.githubusercontent.com/assets/10930201/23723225/f8d46910-040d-11e7-8d7f-39b8a0ae92f7.png">
 
 # Blocks
 
-Click on the "Blocks" tab on the left hand side of the page. Here is where our Watson and Initial State blocks are going to go.
+Click on the "Blocks" tab on the left hand side of the page. Here is where our Watson and Initial State code is going to go.
 
-
+Create a block and name it - I just called mine "Sentiment". You should only have one key option because we didn't create any extra.
 
 
