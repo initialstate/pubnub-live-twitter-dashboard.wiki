@@ -21,20 +21,19 @@ Click on the "Blocks" tab on the left hand side of the page. Here is where our W
 Create a block and name it - I just called mine "Sentiment". You should only have one key option because we didn't create any extra. Click "Create".
 
 <p align="center">
-<img width="50%" alt="screen shot 2017-03-08 at 2 39 47 pm" src="https://cloud.githubusercontent.com/assets/10930201/23723266/1e2fbeda-040e-11e7-8427-826b632af73f.png"></p>
+<img width="50%" alt="screen shot 2017-03-08 at 2 39 47 pm" src="https://cloud.githubusercontent.com/assets/10930201/23723266/1e2fbeda-040e-11e7-8427-826b632af73f.png">
+</p>
 
 Click on your new block to be taken to its event handlers. Since you haven't created any yet, you will be prompted to. 
 
 <img width="100%" alt="screen shot 2017-03-08 at 2 51 29 pm" src="https://cloud.githubusercontent.com/assets/10930201/23723434/c9489cf6-040e-11e7-9f60-e36979224b9f.png">
 
-
 # IBM Watson Event Handler
-
 
 Name this one "IBM Watson" and name the channel "sentiment-analysis". Select "Before publish or fire" as the type.
 
 <p align="center">
-<img width="50%" alt="screen shot 2017-03-08 at 3 31 42 pm" src="https://cloud.githubusercontent.com/assets/10930201/23724996/7c719292-0414-11e7-9edc-d99c82d0c376.png">
+<img width="50%" alt="screen shot 2017-03-08 at 3 31 17 pm" src="https://cloud.githubusercontent.com/assets/10930201/23724996/7c719292-0414-11e7-9edc-d99c82d0c376.png">
 </p>
 
 You'll be taken to a page with a code box and debug console. We are going to replace all of the code inside of the box with code for the [IBM Watson: Sentiment and Context Analysis block](https://www.pubnub.com/blocks-catalog/group-sentiment-analysis/). You can copy this code from the [IBMWatson.js file](https://github.com/initialstate/pubnub-live-twitter-dashboard/blob/master/IBMWatson.js).
