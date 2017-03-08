@@ -2,7 +2,7 @@
 
 The key to this entire project is [PubNub](https://www.pubnub.com/). Their slogan, "Realtime Apps Made Simple", is true. They provide over 70 [SDKs](https://www.pubnub.com/docs#all-sdks-home) and have plenty of pre-connected services in the form of ["Blocks"](https://www.pubnub.com/blocks-catalog/). These blocks are basically bits of code that process your data before or after it's sent to it's destination - no server needed!
 
-We will be using both the IBM Watson Sentiment Analysis block and the Initial State block.
+We will be using both the [IBM Watson Sentiment Analysis block](https://www.pubnub.com/blocks-catalog/group-sentiment-analysis/) and the [Initial State block]().
 
 # Getting Started
 
@@ -27,4 +27,19 @@ Click on your new block to be taken to its event handlers. Since you haven't cre
 
 <img width="100%" alt="screen shot 2017-03-08 at 2 51 29 pm" src="https://cloud.githubusercontent.com/assets/10930201/23723434/c9489cf6-040e-11e7-9f60-e36979224b9f.png">
 
+# IBM Watson Event Handler
+
+Name this one "IBM Watson" and name the channel "sentiment-analysis". Select "Before publish or fire" as the type.
+
+You'll be taken to a page with a code box and debug console. We are going to replace all of the code inside of the box with code for the [IBM Watson: Sentiment and Context Analysis block](https://www.pubnub.com/blocks-catalog/group-sentiment-analysis/). You can copy this code from the [IBMWatson.js file](https://github.com/initialstate/pubnub-live-twitter-dashboard/blob/master/IBMWatson.js).
+
+Click the save icon to keep your changes. We're going to add our Watson API key later.
+
+# Initial State Event Handler
+
+Click the "+" next to the IBM Watson tab. We can now create the Initial State event handler. I named it "Initial State" with the channel name "initial-state-streamer". Select "After publish or fire" as the type.
+
+Replace this handler's code with the code for the [Initial State block](https://www.pubnub.com/blocks-catalog/initial-state-visualize-iot-data/). You can copy this code from the [InitialState.js file](https://github.com/initialstate/pubnub-live-twitter-dashboard/blob/master/InitialState.js).
+
+Click the save icon to keep your changes. We're going to add our Initial State access key later.
 
