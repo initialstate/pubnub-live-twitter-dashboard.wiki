@@ -2,7 +2,7 @@
 
 The key to this entire project is [PubNub](https://www.pubnub.com/). Their slogan, "Realtime Apps Made Simple", is true. They provide over 70 [SDKs](https://www.pubnub.com/docs#all-sdks-home) and have plenty of pre-connected services in the form of ["Blocks"](https://www.pubnub.com/blocks-catalog/). These blocks are basically bits of code that process your data before or after it's sent to it's destination - no server needed!
 
-We will be using both the [IBM Watson Sentiment Analysis block](https://www.pubnub.com/blocks-catalog/group-sentiment-analysis/) and the [Initial State block]().
+We will be using both the [IBM Watson Sentiment Analysis block](https://www.pubnub.com/blocks-catalog/group-sentiment-analysis/) and the [Initial State block](). We will also be using [PubNub's live Twitter stream](https://www.pubnub.com/developers/realtime-data-streams/twitter-stream/).
 
 # Getting Started
 
