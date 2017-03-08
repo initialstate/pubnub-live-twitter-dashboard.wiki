@@ -8,7 +8,7 @@ We will be using both the IBM Watson Sentiment Analysis block and the Initial St
 
 First things first, you need to create a PubNub account. You can register here: [https://admin.pubnub.com/#/register](https://admin.pubnub.com/#/register)
 
-Once you're in and on the main page, scroll down to create an app. Apps are basically treated like projects, so each one has unique keys and blocks. Enter the name you want for your app (I named mine "Current Emotion in US") and click "Create New App". Click on your new app!
+<img width="30%" alt="screen shot 2017-03-08 at 1 57 55 pm" align="left" src="https://cloud.githubusercontent.com/assets/10930201/23722931/d7ad1120-040c-11e7-8e7f-6d769180cc35.png">Once you're in and on the main page, scroll down to create an app. Apps are basically treated like projects, so each one has unique keys and blocks. Enter the name you want for your app (I named mine "Current Emotion in US") and click "Create New App". Click on your new app!
 
 You will be taken to the "Key Info" page for your app. We'll need these keys later!
 
