@@ -18,8 +18,9 @@ You will be taken to the "Key Info" page for your app. We'll need these keys lat
 
 Click on the "Blocks" tab on the left hand side of the page. Here is where our Watson and Initial State code is going to go.
 
-Create a block and name it - I just called mine "Sentiment". You should only have one key option because we didn't create any extra.
+Create a block and name it - I just called mine "Sentiment". You should only have one key option because we didn't create any extra. Click "Create".
 
-<img width="100%" alt="screen shot 2017-03-08 at 2 39 47 pm" src="https://cloud.githubusercontent.com/assets/10930201/23723266/1e2fbeda-040e-11e7-8427-826b632af73f.png">
+<p align="center">
+<img width="50%" alt="screen shot 2017-03-08 at 2 39 47 pm" src="https://cloud.githubusercontent.com/assets/10930201/23723266/1e2fbeda-040e-11e7-8427-826b632af73f.png"></p>
 
 
