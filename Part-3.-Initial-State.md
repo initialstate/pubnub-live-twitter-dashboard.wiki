@@ -47,7 +47,11 @@ Go back to your Initial State account in your web browser. We only sent our buck
 
 <img width="30%" alt="screen shot 2017-03-09 at 3 11 21 pm" src="https://cloud.githubusercontent.com/assets/10930201/23770924/b0a243f6-04da-11e7-913d-76136031cc6c.png" align="left">
 
-At the top of your bucket shelf, click the +cloud icon to create a new streaming bucket. Name your bucket and check the "Configure Endpoint Keys" box to specify the bucket key. **This must match the key you just sent through PubNub so enter "pubnubTest".** Click the "Create" button at the bottom and the new bucket should be listed at the top of your shelf.
+At the top of your bucket shelf, click the +cloud icon to create a new streaming bucket. Name your bucket and check the "Configure Endpoint Keys" box to specify the bucket key. 
+
+**This must match the key you just sent through PubNub so enter "pubnubTest".** 
+
+Click the "Create" button at the bottom and the new bucket should be listed at the top of your shelf.
 
 <img width="15%" alt="screen shot 2016-01-22 at 10 58 52 am" src="https://cloud.githubusercontent.com/assets/10930201/23770999/f28f1a5a-04da-11e7-89ab-eca8c3e78b40.png" align="right">
 
