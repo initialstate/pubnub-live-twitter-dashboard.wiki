@@ -45,7 +45,9 @@ Now let's go check out our message in a dashboard.
 
 <img width="20%" alt="screen shot 2016-01-22 at 10 58 52 am" src="https://cloud.githubusercontent.com/assets/10930201/23770999/f28f1a5a-04da-11e7-89ab-eca8c3e78b40.png" align="left">
 
-Go back to your Initial State account in your web browser. We only sent our bucket key, so we need to manually create a bucket using the bucket shelf.
+Go back to your Initial State account in your web browser. 
+
+We only sent our bucket key, so we need to manually create a bucket using the bucket shelf.
 
 <img width="30%" alt="screen shot 2017-03-09 at 3 11 21 pm" src="https://cloud.githubusercontent.com/assets/10930201/23770924/b0a243f6-04da-11e7-913d-76136031cc6c.png" align="left">
 
