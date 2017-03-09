@@ -49,7 +49,7 @@ Go back to your Initial State account in your web browser. We only sent our buck
 
 At the top of your bucket shelf, click the +cloud icon to create a new streaming bucket. Name your bucket and check the "Configure Endpoint Keys" box to specify the bucket key. **This must match the key you just sent through PubNub so enter "pubnubTest".** Click the "Create" button at the bottom and the new bucket should be listed at the top of your shelf.
 
-<img width="20%" alt="screen shot 2016-01-22 at 10 58 52 am" src="https://cloud.githubusercontent.com/assets/10930201/23770999/f28f1a5a-04da-11e7-89ab-eca8c3e78b40.png" align="left">
+<img width="20%" alt="screen shot 2016-01-22 at 10 58 52 am" src="https://cloud.githubusercontent.com/assets/10930201/23770999/f28f1a5a-04da-11e7-89ab-eca8c3e78b40.png" align="right">
 
 Click on this bucket and you'll see a tile that says "temperature" with a value of 16!
 
