@@ -45,7 +45,7 @@ Now let's go check out our message in a dashboard.
 
 Go back to your Initial State account in your web browser. We only sent our bucket key, so we need to manually create a bucket using the bucket shelf.
 
-<img width="30%" alt="screen shot 2017-03-09 at 3 11 21 pm" src="https://cloud.githubusercontent.com/assets/10930201/23770924/b0a243f6-04da-11e7-913d-76136031cc6c.png" align="left">
+<img width="40%" alt="screen shot 2017-03-09 at 3 11 21 pm" src="https://cloud.githubusercontent.com/assets/10930201/23770924/b0a243f6-04da-11e7-913d-76136031cc6c.png" align="left">
 
 At the top of your bucket shelf, click the +cloud icon to create a new streaming bucket. Name your bucket and check the "Configure Endpoint Keys" box to specify the bucket key. 
 
