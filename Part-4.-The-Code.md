@@ -13,4 +13,20 @@ Lines 23-33 handle the results of any publish call and will tell us if a publish
 
 Lines 36-71 handle the subscription to the Twitter stream. If you want to change what keywords are looked for, you can do so on line 40 ('Donald' was omitted because I kept picking up tweets about McDonald's). Starting at line 64, we actually handle the tweets - first searching for any of the keywords and then publishing the message to our sentiment-analysis channel (which is associated with the IBM Watson block).
 
-Lines 74-134 handle the subscription to the sentiment analysis output.
+Lines 74-134 handle the subscription to the sentiment analysis output. On line 78 we specify our Initial State bucket key ("pubnubtrump"). We will need this to create our bucket in Initial State! Lines 99-134 handle the sentiment analysis response. We build the payload to send to our Initial State block here (using the merge function on lines 137-145) and then publish it.
+
+Lines 149-155 are where we configure our PubNub channel subscriptions and tell them which callback class to use.
+
+# Run the Script
+
+Run the script with 
+```
+python pubnubStream.py
+```
+
+You should see the payload start printing out and output in your PubNub block debug console!
+
+Time to check the tweets out in a dashboard.
+
+[<< Part 4: Testing Twitter](Part-4.-Testing-Twitter) - [Part 5: Your Personal Dashboard >>](Part-5.-Your-Personal-Dashboard)
+
