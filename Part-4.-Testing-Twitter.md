@@ -23,7 +23,6 @@ Give it a second or two to actually find a tweet that matches our criteria on li
 Here we go Trump care conservative Republicans are not happy but from past told them to shut up and vote the way he tells them to so funny
 #NativeNationsRise #yourlastterm @realDonaldTrump https://t.co/o2a4d7g3wT
 45 says we should “invest in women’s health,” but has only nominated anti-choice #SCOTUS . #StopGorsuch #TrumpLies #TheResistance
-@FoxNews @PressSec @POTUS
 ```
 
 If that works, we can move on to the master script!
