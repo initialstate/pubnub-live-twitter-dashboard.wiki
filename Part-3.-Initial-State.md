@@ -41,7 +41,7 @@ Click "Publish". If you see the following message in the debug console, then you
 
 Now let's go check out our message in a dashboard.
 
-###Step 6: Profit
+# Profit
 
 Go back to your Initial State account in your web browser. We only sent our bucket key, so we need to manually create a bucket using the bucket shelf.
 
