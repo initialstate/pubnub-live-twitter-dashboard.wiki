@@ -6,6 +6,5 @@
 - [**Part 3**: Initial State](Part-3.-Initial-State)
 - [**Part 4**: Putting it All Together](Part-4.-Putting-it-All-Together)
     - [Testing Twitter](Part-4.-Testing-Twitter)
-    - [Testing the PubNub Blocks](Part-4.-Testing-the-PubNub-Blocks)
     - [The Code](Part-4.-The-Code)
 - [**Part 5**: Your Personal Dashboard](Part-5.-Your-Personal-Dashboard)
