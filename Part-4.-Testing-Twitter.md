@@ -1,5 +1,5 @@
 <p align="center">
-<img width="80%" src="https://cloud.githubusercontent.com/assets/10930201/23808439/7d5a2d32-058f-11e7-91c8-3924fa97a5c4.png">
+<img width="60%" src="https://cloud.githubusercontent.com/assets/10930201/23808439/7d5a2d32-058f-11e7-91c8-3924fa97a5c4.png">
 </p>
 Twitter does have [their own API](), but PubNub has made consuming it easy by providing us with a public subscription key.
 
