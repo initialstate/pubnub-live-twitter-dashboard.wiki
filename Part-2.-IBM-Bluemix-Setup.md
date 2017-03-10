@@ -24,6 +24,22 @@ Select the "View Credentials" drop-down to see your "apiKey". **Copy-paste this 
 
 > Note: IBM Bluemix just announced the [retirement of the AlchemyAPI service](https://www.ibm.com/blogs/bluemix/2017/03/bye-bye-alchemyapi/). They say to use instead the Natural Language Understanding service, also under Watson. This might change the IBM Sentiment Analysis block inside of PubNub - I'm sure they'll update it soon!
 
+# Test the Streamer
+
+Go to the IBM Sentiment Analysis block inside of your PubNub app. Make sure that the block is **Running** and that you added your API key to the code.
+
+Copy-paste the following into the "Test Payload" box:
+```
+{
+    "session_id": 1,
+    "text": "I am happy!"
+}
+```
+
+Click "Publish". If you see the following message in the debug console, then you successfully published to Watson and receive a sentiment score! 
+
+<img width="100%" alt="screen shot 2017-03-10 at 11 06 26 am" src="https://cloud.githubusercontent.com/assets/10930201/23804967/a73b614c-0581-11e7-83f8-0ea757e31857.png">
+
 Now to get our Initial State access key!
 
 [<< Part 1: PubNub Setup](Part-1.-PubNub-Setup) - [Part 3: Initial State >>](Part-3.-Initial-State)
