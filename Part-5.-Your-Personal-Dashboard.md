@@ -30,4 +30,6 @@ And now you have a beautiful dashboard that updates in real-time! It's also inte
 
 ![pubnubgifhover](https://cloud.githubusercontent.com/assets/10930201/23862496/24e6ca36-07db-11e7-908e-6e3f4546a345.gif)
 
+> Note: Using Real-Time Expressions requires either a [Personal or Professional plan from Initial State](http://support.initialstate.com/knowledgebase/articles/747096-pricing-tiers)
+
 [<< Part 4: The Code](Part-4.-The-Code) - [BONUS - Part 6: Add Tweet Locations >>](BONUS-Part-6.-Add-Tweet-Locations)
