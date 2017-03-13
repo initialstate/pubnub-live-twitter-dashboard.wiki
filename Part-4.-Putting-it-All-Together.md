@@ -1,4 +1,4 @@
-![pubnubscreenie](https://cloud.githubusercontent.com/assets/10930201/23805067/122dc58a-0582-11e7-8a39-6ee9dbe6ecf2.png)
+![pubnubgifstream](https://cloud.githubusercontent.com/assets/10930201/23861270/8a107fd2-07d7-11e7-9ef8-64ccb46fcb93.gif)
 
 Now that we've got the pieces working, it's time to build our masterpiece.
 
