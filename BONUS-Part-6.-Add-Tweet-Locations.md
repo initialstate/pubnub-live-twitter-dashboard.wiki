@@ -9,6 +9,7 @@ _**But first**_ you have to get a Google API key and install the geolocation mod
 # Get a Google API Key
 
 From the [geolocation python page](https://pypi.python.org/pypi/geolocation-python):
+
 1. Visit the APIs console at [https://code.google.com/apis/console](https://code.google.com/apis/console) and log in with your Google account
 2. Click the **Services** link from the left-hand menu and activate the **Geocoding API** service
 3. Your API key should now be available from the **API Access** page in the **Simple API Access** section
