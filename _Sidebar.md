@@ -9,3 +9,4 @@
     - [The Code](Part-4.-The-Code)
 - [**Part 5**: Your Personal Dashboard](Part-5.-Your-Personal-Dashboard)
 - [**BONUS - Part 6**: Add Tweet Locations](BONUS-Part-6.-Add-Tweet-Locations)
+- [**BONUS - Part 7**: Live Dashboard](BONUS-Part-7.-Live-Dashboard)
