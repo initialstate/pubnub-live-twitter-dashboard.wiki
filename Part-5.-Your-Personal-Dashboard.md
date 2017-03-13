@@ -26,5 +26,8 @@ You can find [support articles on what you can do in Tiles](http://support.initi
 5. Added a [Pie chart (Count of events by value)](http://support.initialstate.com/knowledgebase/articles/1085047-tiles-data-view-type-pie-chart) based on [value mapping](http://support.initialstate.com/knowledgebase/articles/1135318-real-time-expressions-map-values-to-emojis): =([Score]>.5:"😀") | ([Score]<-.5:"😠") | ([Score]:"😐")
 6. Added a [Line graph](http://support.initialstate.com/knowledgebase/articles/921213-tiles-data-view-type-line-graph) of all 3 sentiments types [smoothed](http://support.initialstate.com/knowledgebase/articles/1093639-real-time-expressions-smooth-out-a-noisy-line-gra) for better visibility
 
-And now you have a beautiful dashboard that updates in real-time! 
+And now you have a beautiful dashboard that updates in real-time! It's also interactive - mouse over the different tiles to see signal names and values:
 
+![pubnubgifhover](https://cloud.githubusercontent.com/assets/10930201/23862496/24e6ca36-07db-11e7-908e-6e3f4546a345.gif)
+
+[<< Part 4: The Code](Part-4.-The-Code) - [BONUS - Part 6: Add Tweet Locations >>](BONUS-Part-6.-Add-Tweet-Locations)
