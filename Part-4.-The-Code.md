@@ -17,6 +17,8 @@ Lines 74-134 handle the subscription to the sentiment analysis output. On line 7
 
 Lines 149-155 are where we configure our PubNub channel subscriptions and tell them which callback class to use.
 
+> Note: On line 67 we are sleeping for 90 seconds before publishing to our sentiment analysis block. This line is present because the free tier for IBM Bluemix appears to cap users at 1,000 calls a day. Only sending every minute and a half ensures that we never reach that cap. If you want near-real-time action, just remove the sleep.
+
 # Run the Script
 
 Run the script with 
