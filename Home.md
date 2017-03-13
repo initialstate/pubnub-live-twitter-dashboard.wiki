@@ -2,7 +2,7 @@
 
 We live in the age of social media. [Approximately 6,000 tweets are tweeted _every second_](http://www.internetlivestats.com/twitter-statistics/)!
 
-It's no wonder that social media has begun to affect more than how many cat videos you watch a day. Much in the same way that the [debut of the home television affected the 1960 U.S. Presidential election](http://content.time.com/time/nation/article/0,8599,2021078,00.html), social media became an entirely new variable in the complex equation of public decision making.
+It's no wonder that social media has begun to affect more than how many cat videos you watch a day. Much in the same way that the [debut of the home television affected the 1960 U.S. Presidential election](http://content.time.com/time/nation/article/0,8599,2021078,00.html), social media has become an entirely new variable in the complex equation of public decision making.
 
 As exciting as it is to be living in such a connected time, it's even more exciting to have access to tools that let us, everyday people, explore and catalog and observe the 6,000 public view points being expressed every second!
 
