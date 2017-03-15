@@ -1,7 +1,7 @@
 <p align="center">
 <img width="60%" src="https://cloud.githubusercontent.com/assets/10930201/23808439/7d5a2d32-058f-11e7-91c8-3924fa97a5c4.png">
 </p>
-Twitter does have [their own API](), but PubNub has made consuming it easy by providing us with a public subscription key.
+Twitter does have [their own API](), but PubNub has made consuming it easy by providing us with a public subscription key. As I noted in Part 2, PubNub's Twitter stream only pulls in 50 messages a second, but we're throttling the number of messages sent to IBM Watson's sentiment analysis to just 1,000/day anyways. If you're interested in sifting through all of the tweets every second because you have a less popular keyword, or if you're paying for IBM's services, checkout the last section: [**BONUS Part 7**: The Ultimate Stream](https://github.com/initialstate/pubnub-live-twitter-dashboard/wiki/BONUS-Part-7.-The-Ultimate-Stream)
 
 I wrote this project in Python because that's the language I'm most familiar in, but it could easily be adapted into another language thanks to PubNub's many SDKs.
 
