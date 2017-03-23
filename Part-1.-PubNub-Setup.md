@@ -4,7 +4,7 @@ The key to this entire project is [PubNub](https://www.pubnub.com/). Their sloga
 
 We will be using both the [IBM Watson Sentiment Analysis block](https://www.pubnub.com/blocks-catalog/group-sentiment-analysis/) and the [Initial State block](). We will also be using [PubNub's live Twitter stream](https://www.pubnub.com/developers/realtime-data-streams/twitter-stream/).
 
-> Note: PubNub's Twitter stream only pulls in 50 messages a second ("only" 😂) compared to the 6,000 that actually come in. I chose to use it instead of the Twitter API because I'm already throttling the number of messages I send to IBM Watson's sentiment analysis to just 1,000/day to stay within their free trial guidelines (I was meeting this cap after about an hour of running the script unregulated). If you're interested in sifting through **all** of the tweets every second because you have a less popular keyword, _or_ if you're paying for IBM's services, checkout the last section: [**BONUS - Part 7**: The Ultimate Stream](BONUS-Part-7.-The-Ultimate-Stream)
+> Note: PubNub's Twitter stream only pulls in 50 messages a second ("only" 😂) compared to the 6,000 that actually come in. I chose to use it instead of the Twitter API because I'm already throttling the number of messages I send to IBM Watson's sentiment analysis to just 1,000/day to stay within their free trial guidelines (I was meeting this cap after about an hour of running the script unregulated). If you're interested in sifting through **all** of the tweets every second because you have a less popular keyword, _or_ if you're paying for IBM's services, checkout the last section: [**BONUS - Part 7**: The Unlimited Stream](BONUS-Part-7.-The-Unlimited-Stream)
 
 # Getting Started
 
