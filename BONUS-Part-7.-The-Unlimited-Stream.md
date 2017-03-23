@@ -31,3 +31,5 @@ pip install tweepy
 Add your PubNub subscribe and publish keys to this script too!
 
 Now you should be all set to ingest the flood of data!
+
+[<< BONUS - Part 6: Add Tweet Locations](BONUS-Part-6.-Add-Tweet-Locations)
