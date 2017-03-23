@@ -27,7 +27,7 @@ pip install geolocation-python
 
 # Don't Forget
 
-Add your PubNub subscribe/publish keys and your Initial State access key to this script too!
+Add your PubNub subscribe and publish keys to this script too!
 
 The [Map tiles](http://support.initialstate.com/knowledgebase/articles/800232-tiles-data-view-type-map) should automatically pop up inside of your Initial State bucket.
 
