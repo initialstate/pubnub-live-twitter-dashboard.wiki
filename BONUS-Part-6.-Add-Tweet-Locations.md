@@ -31,5 +31,5 @@ Add your PubNub subscribe and publish keys to this script too!
 
 The [Map tiles](http://support.initialstate.com/knowledgebase/articles/800232-tiles-data-view-type-map) should automatically pop up inside of your Initial State bucket.
 
-[<< Part 5: Your Personal Dashboard](Part-5.-Your-Personal-Dashboard) - [BONUS - Part 7: Live Dashboard >>](BONUS-Part-7.-Live-Dashboard)
+[<< Part 5: Your Personal Dashboard](Part-5.-Your-Personal-Dashboard) - [BONUS - Part 7: The Unlimited Stream >>](BONUS-Part-7.-The-Unlimited-Stream)
 
