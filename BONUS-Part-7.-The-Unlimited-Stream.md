@@ -30,6 +30,6 @@ pip install tweepy
 
 Add your PubNub subscribe and publish keys to this script too!
 
-Now you should be all set to ingest the flood of data!
+Now you should be all set to ingest the flood of data! I must say that I was super impressed watching PubNub successfully send messages to Watson, give me the response, and then send that data to Initial State even though I was absolutely hammering it. I mean, I hit my 1000 calls a day in less than 5 minutes!
 
 [<< BONUS - Part 6: Add Tweet Locations](BONUS-Part-6.-Add-Tweet-Locations)
