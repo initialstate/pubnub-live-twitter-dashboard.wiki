@@ -34,6 +34,9 @@ npm install @google/maps
 
 > Note: If you receive a permissions error, add "sudo" to the front of the command
 
+# For Node, edit the IBM Watson Block
+To get location data from Twitter and then stream it based on the associated tweet's score, I just added 2 lines to the IBM Watson block inside of my PubNub app. You can copy that block code [here](https://github.com/initialstate/pubnub-live-twitter-dashboard/blob/master/IBMWatsonLocation.js). _Be sure to put your IBM API key on line 13!_
+
 # Don't Forget
 
 Add your PubNub subscribe and publish keys to this script too!
