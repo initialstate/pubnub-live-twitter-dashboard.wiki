@@ -1,9 +1,11 @@
+# Python
+
 The final script is called [pubnubStream.py](https://github.com/initialstate/pubnub-live-twitter-dashboard/blob/master/pubnubStream.py).
 
 The most important thing you need to do before you try to run this script is **add your PubNub keys**:
 * Lines 17 and 18: These keys can be found inside of the PubNub App you created in Part 1. Click on the "Key Info" tab and then on the "Free" key block to copy-paste them.
 
-# A Brief Overview of the Code
+## A Brief Overview of the Code
 
 Lines 1-5 import all of our modules.
 
@@ -19,7 +21,7 @@ Lines 149-155 are where we configure our PubNub channel subscriptions and tell t
 
 > Note: On line 67 we are sleeping for 90 seconds before publishing to our sentiment analysis block. This line is present because the free tier for IBM Bluemix appears to cap users at 1,000 calls a day. Only sending every minute and a half ensures that we never reach that cap. If you want near-real-time action, just remove the sleep.
 
-# Run the Script
+## Run the Script
 
 Run the script with 
 ```
