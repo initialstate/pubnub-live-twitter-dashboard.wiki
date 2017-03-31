@@ -30,7 +30,7 @@ python pubnubStream.py
 
 You should see the payload start printing out and output in your PubNub block debug console!
 
-# JavaScript
+# Node
 
 The final script is called [pubnubStream.js](https://github.com/initialstate/pubnub-live-twitter-dashboard/blob/master/pubnubStream.js).
 
