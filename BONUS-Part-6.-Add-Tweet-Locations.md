@@ -2,7 +2,7 @@
 
 Want to add maps to your dashboard that show which areas of the world are the most positive/negative/neutral?
 
-Just run the [pubnubStreamLocation.py script](https://github.com/initialstate/pubnub-live-twitter-dashboard/blob/master/pubnubStreamLocation.py) instead!
+Just run the [pubnubStreamLocation.py script](https://github.com/initialstate/pubnub-live-twitter-dashboard/blob/master/pubnubStreamLocation.py) or the [pubnubStreamLocation.js script](https://github.com/initialstate/pubnub-live-twitter-dashboard/blob/master/pubnubStreamLocation.js) instead!
 
 _**But first**_ you have to get a Google API key and install the geolocation module based on Google Maps.
 
@@ -18,9 +18,18 @@ From the [geolocation python page](https://pypi.python.org/pypi/geolocation-pyth
 
 # Install the Geocode Module
 
+### Python
+
 Install [the geolocation module](https://pypi.python.org/pypi/geolocation-python):
 ```
 pip install geolocation-python
+```
+
+### Node
+
+Install [the geolocation module](https://pypi.python.org/pypi/geolocation-python):
+```
+npm install @google/maps
 ```
 
 > Note: If you receive a permissions error, add "sudo" to the front of the command
