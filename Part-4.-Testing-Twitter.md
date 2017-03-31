@@ -4,7 +4,7 @@
 Twitter does have [their own API](https://dev.twitter.com/rest/public), but PubNub has made consuming it easy by providing us with a public subscription key. As I noted in Part 2, PubNub's Twitter stream only pulls in 50 messages a second, but we're throttling the number of messages sent to IBM Watson's sentiment analysis to just 1,000/day anyways. If you're interested in sifting through all of the tweets every second because you have a less popular keyword, or if you're paying for IBM's services, checkout the last section: [**BONUS - Part 7**: The Ultimate Stream](BONUS-Part-7.-The-Ultimate-Stream)
 
 
-I initially wrote this project in Python because that's the language I'm most familiar in, but I've gone ahead and added JavaScript versions of all the scripts too! These could easily be adapted into another language thanks to PubNub's many SDKs.
+I initially wrote this project in Python because that's the language I'm most familiar in, but I've gone ahead and added Node JS versions of all the scripts too! These could easily be adapted into another language thanks to PubNub's many SDKs.
 
 # Python
 To use PubNub on your own machine (or perhaps a Raspberry Pi?), you need to install it using the command line:
@@ -32,7 +32,7 @@ Here we go Trump care conservative Republicans are not happy but from past told 
 
 If that works, we can move on to the master script!
 
-# JavaScript
+# Node
 To use PubNub on your own machine (or perhaps a Raspberry Pi?), you need to install it using the command line:
 ```
 npm install pubnub
