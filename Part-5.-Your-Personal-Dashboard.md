@@ -18,6 +18,7 @@ You can find [support articles on what you can do in Tiles](http://support.initi
 <p align="center">
 <img width="70%" src="https://cloud.githubusercontent.com/assets/10930201/23805067/122dc58a-0582-11e7-8a39-6ee9dbe6ecf2.png">
 </p>
+
 1. [Resized and moved my tiles](http://support.initialstate.com/knowledgebase/articles/750759-tiles-resizing-and-moving)
 
 2. Changed all the level tiles to [Gauge graphs](http://support.initialstate.com/knowledgebase/articles/912186-tiles-data-view-type-gauge)
