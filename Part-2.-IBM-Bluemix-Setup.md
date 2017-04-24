@@ -22,7 +22,7 @@ You should be taking to a new service page. Click on the "Service Credentials" t
 
 Select the "View Credentials" drop-down to see your "apiKey". **Copy-paste this key to line 13 in your IBM Watson PubNub block.**
 
-> Note: IBM Bluemix just announced the [retirement of the AlchemyAPI service](https://www.ibm.com/blogs/bluemix/2017/03/bye-bye-alchemyapi/). They say to use instead the Natural Language Understanding service, also under Watson. This might change the IBM Sentiment Analysis block inside of PubNub - I'm sure they'll update it soon!
+> Note: IBM Bluemix just announced the [retirement of the AlchemyAPI service](https://www.ibm.com/blogs/bluemix/2017/03/bye-bye-alchemyapi/). They say to use instead the Natural Language Understanding service, also under Watson. **Use the [IBMWatsonUpdated.js](https://github.com/initialstate/pubnub-live-twitter-dashboard/blob/master/IBMWatsonUpdated.js) script for your IBM block if using the Natural Language Understanding service.**
 
 # Test the Streamer
 
