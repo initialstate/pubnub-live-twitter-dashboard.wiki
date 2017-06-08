@@ -38,7 +38,7 @@ Name this one "IBM Watson" and name the channel "sentiment-analysis". Select "Be
 <img width="50%" alt="screen shot 2017-03-08 at 3 31 17 pm" src="https://cloud.githubusercontent.com/assets/10930201/23724996/7c719292-0414-11e7-9edc-d99c82d0c376.png">
 </p>
 
-You'll be taken to a page with a code box and debug console. We are going to replace all of the code inside of the box with code for the [IBM Watson: Sentiment and Context Analysis block](https://www.pubnub.com/blocks-catalog/group-sentiment-analysis/). You can copy this code from the [IBMWatson.js file](https://github.com/initialstate/pubnub-live-twitter-dashboard/blob/master/IBMWatson.js).
+You'll be taken to a page with a code box and debug console. We are going to replace all of the code inside of the box with code for the [IBM Watson: Sentiment and Context Analysis block](https://www.pubnub.com/docs/blocks-catalog/group-sentiment-analysis). _PubNub just updated this block to reflect the changes to the IBM Sentiment Analysis handler_.
 
 Click the save icon to keep your changes. We're going to add our Watson API key later.
 
