@@ -14,29 +14,27 @@ Click on that bucket and you should see Tiles pop up for Tweet, Positive Level, 
 
 If you want to make your dashboard both more informative _and_ attractive, keep reading!
 
-You can find [support articles on what you can do in Tiles](http://support.initialstate.com/knowledgebase/topics/102613-tiles), but I'm going to walk through the main things I changed with links to the relevant support article:
+You can find [support articles on what you can do in Tiles](https://support.initialstate.com/hc/en-us/articles/360002665692-Introduction-to-Tiles?utm_source=github&utm_medium=article&utm_campaign=%5BS%5D%20-%20%5BTut%5D%20-%20Pubnub%20Twitter%20Dashboard%20-%20%5BFUS%5D%20-%20Tiles%20Support), but I'm going to walk through the main things I changed with links to the relevant support article:
 <p align="center">
 <img width="70%" src="https://cloud.githubusercontent.com/assets/10930201/23805067/122dc58a-0582-11e7-8a39-6ee9dbe6ecf2.png">
 </p>
 
-1. [Resized and moved my tiles](http://support.initialstate.com/knowledgebase/articles/750759-tiles-resizing-and-moving)
+1. [Resized and moved my tiles](https://support.initialstate.com/hc/en-us/articles/360002734012-Resizing-Moving?utm_source=github&utm_medium=article&utm_campaign=%5BS%5D%20-%20%5BTut%5D%20-%20Pubnub%20Twitter%20Dashboard%20-%20%5BFUS%5D%20-%20Move%20Tiles%20Support)
 
-2. Changed all the level tiles to [Gauge graphs](http://support.initialstate.com/knowledgebase/articles/912186-tiles-data-view-type-gauge)
+2. Changed all the level tiles to [Gauge graphs](https://support.initialstate.com/hc/en-us/articles/360002741552-Data-View-Type-Gauge?utm_source=github&utm_medium=article&utm_campaign=%5BS%5D%20-%20%5BTut%5D%20-%20Pubnub%20Twitter%20Dashboard%20-%20%5BFUS%5D%20-%20Gauge%20Tile%20Support)
 
-3. Changed the score tile to a [Summary (Last) graph](http://support.initialstate.com/knowledgebase/articles/1085029-tiles-data-view-type-summary-statistics)
+3. Changed the score tile to a [Summary (Last) graph](https://support.initialstate.com/hc/en-us/articles/360002756371-Data-View-Type-Summary-Statistics-?utm_source=github&utm_medium=article&utm_campaign=%5BS%5D%20-%20%5BTut%5D%20-%20Pubnub%20Twitter%20Dashboard%20-%20%5BFUS%5D%20-%20Summary%20Tile%20Support)
 
-4. [Added another score tile](http://support.initialstate.com/knowledgebase/articles/871248-tiles-add-a-tile) as a [Line graph](http://support.initialstate.com/knowledgebase/articles/921213-tiles-data-view-type-line-graph) with a zero baseline for reference (added signal "=[Score]*0" using [Real-time Expressions](http://support.initialstate.com/knowledgebase/articles/1093237-real-time-expressions-introduction)).
+4. Added another score tile as a [Line graph](https://support.initialstate.com/hc/en-us/articles/360002756851-Data-View-Type-Line-Graph?utm_source=github&utm_medium=article&utm_campaign=%5BS%5D%20-%20%5BTut%5D%20-%20Pubnub%20Twitter%20Dashboard%20-%20%5BFUS%5D%20-%20Line%20Graph%20Support) with a zero baseline for reference (added signal "=[Score]*0" using [Real-time Expressions](https://support.initialstate.com/hc/en-us/articles/360002999932-Introduction-to-Real-Time-Expressions?utm_source=github&utm_medium=article&utm_campaign=%5BS%5D%20-%20%5BTut%5D%20-%20Pubnub%20Twitter%20Dashboard%20-%20%5BFUS%5D%20-%20Expressions%20Support)).
 
-5. Added an "Overall Sentiment" Summary (Last) tile using [value mapping](http://support.initialstate.com/knowledgebase/articles/1135318-real-time-expressions-map-values-to-emojis): =([Score]>.25:"😀") | ([Score]<-.25:"😠") | ([Score]:"😐")
+5. Added an "Overall Sentiment" Summary (Last) tile using [value mapping](https://support.initialstate.com/hc/en-us/articles/360003152772-Map-Values-to-Emojis?utm_source=github&utm_medium=article&utm_campaign=%5BS%5D%20-%20%5BTut%5D%20-%20Pubnub%20Twitter%20Dashboard%20-%20%5BFUS%5D%20-%20Map%20to%20Emoji): =([Score]>.25:"😀") | ([Score]<-.25:"😠") | ([Score]:"😐")
 
-6. Added a [Pie chart (Count of events by value)](http://support.initialstate.com/knowledgebase/articles/1085047-tiles-data-view-type-pie-chart) based on [value mapping](http://support.initialstate.com/knowledgebase/articles/1135318-real-time-expressions-map-values-to-emojis): =([Score]>.5:"😀") | ([Score]<-.5:"😠") | ([Score]:"😐")
+6. Added a [Pie chart (Count of events by value)](https://support.initialstate.com/hc/en-us/articles/360002804491-Data-View-Type-Pie-Chart?utm_source=github&utm_medium=article&utm_campaign=%5BS%5D%20-%20%5BTut%5D%20-%20Pubnub%20Twitter%20Dashboard%20-%20%5BFUS%5D%20-%20Pie%20Chart%20Support) based on [value mapping](https://support.initialstate.com/hc/en-us/articles/360003152772-Map-Values-to-Emojis?utm_source=github&utm_medium=article&utm_campaign=%5BS%5D%20-%20%5BTut%5D%20-%20Pubnub%20Twitter%20Dashboard%20-%20%5BFUS%5D%20-%20Map%20to%20Emoji): =([Score]>.5:"😀") | ([Score]<-.5:"😠") | ([Score]:"😐")
 
-7. Added a [Line graph](http://support.initialstate.com/knowledgebase/articles/921213-tiles-data-view-type-line-graph) of all 3 sentiments types [smoothed](http://support.initialstate.com/knowledgebase/articles/1093639-real-time-expressions-smooth-out-a-noisy-line-gra) for better visibility
+7. Added a [Line graph](https://support.initialstate.com/hc/en-us/articles/360002756851-Data-View-Type-Line-Graph?utm_source=github&utm_medium=article&utm_campaign=%5BS%5D%20-%20%5BTut%5D%20-%20Pubnub%20Twitter%20Dashboard%20-%20%5BFUS%5D%20-%20Line%20Graph%20Support) of all 3 sentiments types [smoothed](https://support.initialstate.com/hc/en-us/articles/360003153452-Smooth-Out-a-Noisy-Line-Graph?utm_source=github&utm_medium=article&utm_campaign=%5BS%5D%20-%20%5BTut%5D%20-%20Pubnub%20Twitter%20Dashboard%20-%20%5BFUS%5D%20-%20Smoothe%20Support) for better visibility
 
 And now you have a beautiful dashboard that updates in real-time! It's also interactive - mouse over the different tiles to see signal names and values:
 
 ![pubnubgifhover](https://cloud.githubusercontent.com/assets/10930201/23862496/24e6ca36-07db-11e7-908e-6e3f4546a345.gif)
-
-> Note: Using Real-Time Expressions requires either a [Personal or Professional plan from Initial State](http://support.initialstate.com/knowledgebase/articles/747096-pricing-tiers)
 
 [<< Part 4: The Code](Part-4.-The-Code) - [BONUS - Part 6: Add Tweet Locations >>](BONUS-Part-6.-Add-Tweet-Locations)
